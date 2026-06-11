@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <title>요기요 안심주문 AI - 아이디어 기획안</title>
+  <style>
+    @font-face{font-family:"Gmarket Sans";src:url("./assets/fonts/GmarketSansTTFLight.ttf") format("truetype");font-weight:300}
+    @font-face{font-family:"Gmarket Sans";src:url("./assets/fonts/GmarketSansTTFMedium.ttf") format("truetype");font-weight:500}
+    @font-face{font-family:"Gmarket Sans";src:url("./assets/fonts/GmarketSansTTFBold.ttf") format("truetype");font-weight:700}
+    :root{--red:#fa0050;--ink:#111;--muted:#555866;--soft:#f7f7f8;--line:#e5e7eb;--blue:#2563eb;--yellow:#ffcc33;--green:#16a34a;--orange:#f97316}
+    *{box-sizing:border-box}
+    html,body{margin:0;background:#e9ebef;color:var(--ink);font-family:"Gmarket Sans","Malgun Gothic",sans-serif;line-height:1.52}
+    @page{size:A4;margin:0}
+    .page{position:relative;width:210mm;min-height:297mm;margin:0 auto;padding:18mm;background:#fff;overflow:hidden;page-break-after:always}
+    .page:last-child{page-break-after:auto}
+    .cover{padding:0;background:radial-gradient(circle at 84% 16%,rgba(250,0,80,.18),transparent 34%),linear-gradient(135deg,#fff 0%,#fff 54%,#fff4f7 100%)}
+    .cover-inner{position:absolute;inset:18mm;display:grid;grid-template-columns:1.05fr .95fr;gap:12mm;align-items:center}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--red);font-size:10.5pt;font-weight:700;letter-spacing:0}
+    .eyebrow:before{content:"";width:22px;height:4px;border-radius:999px;background:var(--red)}
+    h1,h2,h3,p{margin:0}
+    h1{margin-top:14px;font-size:42pt;line-height:1.1;font-weight:700}
+    h2{font-size:25pt;line-height:1.2;font-weight:700}
+    h3{margin-bottom:8px;font-size:13.5pt;line-height:1.35;font-weight:700}
+    .cover-sub{margin-top:18px;max-width:360px;color:#333845;font-size:14.2pt;font-weight:500}
+    .cover-thesis{margin-top:28px;padding:18px 20px;border-left:6px solid var(--red);background:#fff;box-shadow:0 18px 40px rgba(17,17,17,.08);border-radius:8px;font-size:13pt;font-weight:500}
+    .meta{position:absolute;bottom:18mm;left:18mm;right:18mm;display:flex;justify-content:space-between;color:#5c606c;font-size:9.5pt;border-top:1px solid var(--line);padding-top:10px}
+    .phone{width:68mm;height:138mm;margin-left:auto;border-radius:30px;padding:10px;background:#111;box-shadow:0 28px 60px rgba(17,17,17,.26)}
+    .phone-screen{height:100%;border-radius:23px;overflow:hidden;background:#fff;padding:18px 14px}
+    .status-pill{display:inline-flex;padding:6px 10px;border-radius:999px;color:#fff;background:var(--red);font-size:8.5pt;font-weight:700}
+    .phone-title{margin-top:16px;font-size:17pt;line-height:1.25;font-weight:700}
+    .phone-card{margin-top:16px;padding:13px;border:1px solid #ffd0df;border-radius:12px;background:#fff6f9}
+    .phone-card b{display:block;color:var(--red);font-size:11pt;margin-bottom:8px}
+    .phone-card span{display:block;font-size:9pt;color:#343946}
+    .cta{margin-top:12px;padding:10px 12px;border-radius:10px;background:var(--red);color:#fff;text-align:center;font-size:10pt;font-weight:700}
+    .small-list{margin-top:18px;display:grid;gap:9px}
+    .small-row{display:flex;align-items:center;gap:8px;padding:9px 10px;border:1px solid var(--line);border-radius:10px;font-size:8.5pt}
+    .dot{width:8px;height:8px;border-radius:999px;background:var(--green);flex:0 0 auto}
+    .page-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:18px;border-bottom:2px solid #111;padding-bottom:10px}
+    .page-num{color:var(--red);font-size:11pt;font-weight:700}
+    .lead{margin-top:8px;color:#3d4350;font-size:12.2pt;font-weight:500}
+    .body{font-size:10.4pt;color:#303642}
+    .body p+p{margin-top:8px}
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .card{border:1px solid var(--line);border-radius:8px;background:#fff;padding:15px}
+    .card.soft{background:var(--soft)}
+    .callout{margin:16px 0;padding:16px 18px;border-radius:8px;background:#111;color:#fff;font-size:14pt;line-height:1.45;font-weight:700}
+    .callout.red{background:var(--red)}
+    .metric-row{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0 12px}
+    .metric{padding:13px 11px;border-radius:8px;background:#fff;border:1px solid var(--line);border-top:5px solid var(--red);min-height:76px}
+    .metric strong{display:block;color:var(--red);font-size:20pt;line-height:1}
+    .metric span{display:block;margin-top:8px;color:var(--muted);font-size:8.6pt;line-height:1.35;font-weight:500}
+    .bullets{display:grid;gap:8px;margin-top:10px}
+    .bullet{display:grid;grid-template-columns:14px 1fr;gap:8px;font-size:10.1pt;color:#303642}
+    .bullet:before{content:"";width:7px;height:7px;margin-top:8px;border-radius:50%;background:var(--red)}
+    .figure{margin-top:12px;overflow:hidden;border:1px solid var(--line);border-radius:8px;background:#fff}
+    .figure img{display:block;width:100%;height:154px;object-fit:cover;object-position:top left;filter:saturate(.96)}
+    .caption{padding:8px 10px;color:#606572;background:#fbfbfc;border-top:1px solid var(--line);font-size:7.2pt;line-height:1.35}
+    .toc-list{display:grid;gap:10px;margin-top:18px}
+    .toc-item{display:grid;grid-template-columns:46px 1fr 28px;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+    .toc-no{color:var(--red);font-size:12pt;font-weight:700}
+    .toc-title{font-size:12.5pt;font-weight:700}
+    .toc-desc{display:block;margin-top:3px;color:var(--muted);font-size:8.7pt;font-weight:500}
+    .toc-page{color:#8a8f99;font-size:9pt;text-align:right;font-weight:700}
+    .bar-chart{display:grid;gap:11px;margin-top:12px}
+    .bar-row{display:grid;grid-template-columns:130px 1fr 46px;gap:10px;align-items:center;font-size:8.8pt;color:#303642}
+    .bar-track{height:14px;border-radius:99px;background:#eef0f3;overflow:hidden}
+    .bar-fill{height:100%;border-radius:99px;background:linear-gradient(90deg,var(--red),#ff7a9f)}
+    .journey{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:16px 0 12px}
+    .step{position:relative;padding:13px 10px;min-height:92px;border-radius:8px;background:#fff;border:1px solid var(--line)}
+    .step:after{content:"";position:absolute;top:42px;right:-10px;width:10px;height:2px;background:var(--line)}
+    .step:last-child:after{display:none}
+    .step-num{color:var(--red);font-size:9pt;font-weight:700}
+    .step b{display:block;margin-top:6px;font-size:9.5pt;line-height:1.35}
+    .step span{display:block;margin-top:5px;color:var(--muted);font-size:7.4pt;line-height:1.35}
+    .safe-card{padding:18px;border-radius:18px;background:#111;color:#fff;box-shadow:0 16px 30px rgba(17,17,17,.18)}
+    .safe-card .badge{display:inline-flex;padding:6px 10px;border-radius:999px;background:var(--yellow);color:#111;font-size:8pt;font-weight:700}
+    .safe-card h3{margin-top:13px;color:#fff;font-size:18pt}
+    .safe-card p{color:#f2f2f2;font-size:10pt}
+    .safe-line{margin-top:12px;padding-top:11px;border-top:1px solid rgba(255,255,255,.18);font-size:9pt;color:#fff}
+    .stack-table{width:100%;margin-top:12px;border-collapse:separate;border-spacing:0;font-size:8.1pt;overflow:hidden;border:1px solid var(--line);border-radius:8px}
+    .stack-table th{background:#111;color:#fff;padding:8px;text-align:left;font-weight:700}
+    .stack-table td{padding:8px;border-top:1px solid var(--line);vertical-align:top;color:#303642}
+    .stack-table tr:nth-child(even) td{background:#fbfbfc}
+    .arch{display:grid;grid-template-columns:.9fr 1.05fr 1.05fr .9fr;gap:8px;margin-top:12px;align-items:center}
+    .arch-box{min-height:62px;padding:10px;border-radius:8px;border:1px solid var(--line);background:#fff;text-align:center;font-size:8pt;font-weight:700;color:#222836}
+    .arch-box.red{border-color:#ffb7cc;background:#fff5f8}.arch-box.blue{border-color:#bfd4ff;background:#f4f8ff}.arch-box.green{border-color:#bdebd0;background:#f3fff8}
+    .arch-arrow{height:2px;background:var(--line)}
+    .chip-list{display:flex;flex-wrap:wrap;gap:7px;margin-top:11px}
+    .chip{display:inline-flex;padding:6px 9px;border-radius:999px;background:#eef4ff;border:1px solid #dbe7ff;color:#174ea6;font-size:7.7pt;font-weight:700}
+    .source-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+    .source-card{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fff}
+    .source-card img{display:block;width:100%;height:92px;object-fit:cover;object-position:top left}
+    .source-card div{padding:7px 8px;font-size:7pt;color:#555866;line-height:1.35;background:#fbfbfc}
+    .kpi-wrap{position:relative;height:210px;margin-top:12px;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#fff}
+    .kpi-wrap img{width:100%;height:100%;object-fit:cover;opacity:.92}
+    .kpi-label{position:absolute;padding:7px 10px;border-radius:999px;background:rgba(255,255,255,.92);border:1px solid rgba(17,17,17,.08);box-shadow:0 6px 14px rgba(17,17,17,.12);font-size:8pt;font-weight:700;color:#111}
+    .kpi-label.one{left:28px;top:24px;color:var(--green)}.kpi-label.two{right:38px;top:28px;color:var(--red)}.kpi-label.three{left:42px;bottom:32px;color:var(--blue)}.kpi-label.four{right:42px;bottom:34px;color:#9a6a00}
+    .footer-note{position:absolute;left:18mm;right:18mm;bottom:10mm;display:flex;justify-content:space-between;color:#8a8f99;font-size:7.3pt;border-top:1px solid var(--line);padding-top:7px}
+    .accent{color:var(--red);font-weight:700}
+    @media print{html,body{background:#fff}.page{margin:0}}
+  </style>
+</head>
+<body>
+  <section class="page cover">
+    <div class="cover-inner">
+      <div>
+        <div class="eyebrow">Yogiyo X Oracle Hackathon</div>
+        <h1>요기요<br>안심주문 AI</h1>
+        <p class="cover-sub">결제 직전 주문 실패를 AI가 먼저 감지하고 해결 버튼까지 제안하는 체크아웃 안전망</p>
+        <div class="cover-thesis">주문 실패 이후 CS를 줄이는 것이 아니라, 주문 실패 자체를 결제 전에 줄입니다.</div>
+      </div>
+      <div class="phone">
+        <div class="phone-screen">
+          <span class="status-pill">안심주문 체크 중</span>
+          <div class="phone-title">결제 전<br>놓친 조건을 먼저 확인해요</div>
+          <div class="phone-card"><b>주의 필요</b><span>쿠폰 최소 주문금액이 2,000원 부족합니다. 메뉴를 추가하면 5,000원 쿠폰을 적용할 수 있어요.</span><div class="cta">메뉴 추가하고 혜택 적용</div></div>
+          <div class="small-list">
+            <div class="small-row"><span class="dot"></span>주소/배달 가능 여부 확인</div>
+            <div class="small-row"><span class="dot"></span>최종 결제금액 변동 감지</div>
+            <div class="small-row"><span class="dot"></span>유사 오류 사례 기반 설명</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="meta"><span>아이디어 기획안 PDF</span><span>팀명 미정 · 2026.06.11</span></div>
+  </section>
+
+  <section class="page">
+    <div class="page-head"><div><div class="eyebrow">Contents</div><h2>목차</h2><p class="lead">문제 정의에서 실행 계획까지, 심사위원이 확인할 순서대로 정리했습니다.</p></div><div class="page-num">01</div></div>
+    <div class="toc-list">
+      <div class="toc-item"><div class="toc-no">01</div><div><div class="toc-title">Executive Summary</div><span class="toc-desc">아이디어의 결론과 심사 포인트 대응</span></div><div class="toc-page">p.02</div></div>
+      <div class="toc-item"><div class="toc-no">02</div><div><div class="toc-title">기획 배경</div><span class="toc-desc">주문 실패를 사후 처리에서 사전 예방 문제로 재정의</span></div><div class="toc-page">p.03</div></div>
+      <div class="toc-item"><div class="toc-no">03</div><div><div class="toc-title">데이터 기반 문제 정의</div><span class="toc-desc">1,756건 사용자 반응에서 도출한 우선순위</span></div><div class="toc-page">p.04</div></div>
+      <div class="toc-item"><div class="toc-no">04</div><div><div class="toc-title">서비스 컨셉</div><span class="toc-desc">결제 전 안심주문 카드와 사용자 시나리오</span></div><div class="toc-page">p.05</div></div>
+      <div class="toc-item"><div class="toc-no">05</div><div><div class="toc-title">주요 기능</div><span class="toc-desc">룰 기반 판단과 AI 설명을 나눠 설계한 기능 구조</span></div><div class="toc-page">p.06</div></div>
+      <div class="toc-item"><div class="toc-no">06</div><div><div class="toc-title">Oracle/OCI 활용 방안</div><span class="toc-desc">DB, Data Science, Vector Search, Generative AI 연결 구조</span></div><div class="toc-page">p.07</div></div>
+      <div class="toc-item"><div class="toc-no">07</div><div><div class="toc-title">MVP 계획</div><span class="toc-desc">해커톤에서 구현 가능한 범위와 4주 개발 흐름</span></div><div class="toc-page">p.08</div></div>
+      <div class="toc-item"><div class="toc-no">08</div><div><div class="toc-title">KPI 및 기대효과</div><span class="toc-desc">주문 완료율, 이탈률, CS, 프로모션 ROI 측정 방식</span></div><div class="toc-page">p.09</div></div>
+      <div class="toc-item"><div class="toc-no">09</div><div><div class="toc-title">리스크 통제</div><span class="toc-desc">LLM은 설명자로 제한하고 핵심 판단은 룰과 DB로 처리</span></div><div class="toc-page">p.10</div></div>
+      <div class="toc-item"><div class="toc-no">10</div><div><div class="toc-title">출처 및 첨부 근거</div><span class="toc-desc">공식 자료, 프로젝트 데이터, GPT 생성 도식 사용 내역</span></div><div class="toc-page">p.11</div></div>
+    </div>
+    <div class="footer-note"><span>목차</span><span>Submission Guide</span></div>
+  </section>
+
+  <section class="page">
+    <div class="page-head"><div><div class="eyebrow">Executive Summary</div><h2>먼저 결론부터 말하겠습니다</h2><p class="lead">요기요 안심주문 AI는 메뉴 추천 AI가 아닙니다. 주문이 실패하기 전에 막아주는 결제 전 안전장치입니다.</p></div><div class="page-num">02</div></div>
+    <div class="metric-row">
+      <div class="metric"><strong>1,756</strong><span>앱 리뷰·커뮤니티 사용자 목소리 분석</span></div>
+      <div class="metric"><strong>240</strong><span>앱/결제/쿠폰 오류 관련 라벨 데이터</span></div>
+      <div class="metric"><strong>89.7</strong><span>사업성·구현 난이도 통합 선정 점수</span></div>
+      <div class="metric"><strong>P0</strong><span>결제 직전 체크아웃 안전망으로 MVP 가능</span></div>
+    </div>
+    <div class="grid-2">
+      <div class="card soft"><h3>제안 요약</h3><div class="body"><p>결제 직전, 쿠폰 조건·최종 금액·주소·매장 상태·배달 가능 여부를 한 번 더 확인합니다. 문제가 보이면 이유와 바로 누를 수 있는 해결 버튼을 같이 보여줍니다.</p><p>사용자는 결제 실패 후에 원인을 찾지 않아도 됩니다. 주문하기 전에 고치면 됩니다.</p></div></div>
+      <div class="card"><h3>심사 포인트 대응</h3><div class="bullets"><div class="bullet">배경: 결제 직전 실패는 이탈과 CS로 바로 이어집니다.</div><div class="bullet">컨셉: 주문 전 위험을 먼저 짚고, 사용자가 바로 고치게 합니다.</div><div class="bullet">구현: 룰, ML, RAG, GenAI의 역할을 분리해 과장을 줄였습니다.</div><div class="bullet">성과: 주문 완료율, CS 문의, 프로모션 ROI로 검증합니다.</div></div></div>
+    </div>
+    <div class="figure"><img src="./assets/sources/source-hackathon.png" alt="요기요 X 오라클 해커톤 공식 안내 스크린샷"><div class="caption">근거 이미지: 요기요 X 오라클 해커톤 공식 안내 페이지 스크린샷. 출처: https://wesangcareer.ninehire.site/yogiyo_hackathon</div></div>
+    <div class="footer-note"><span>요기요 안심주문 AI</span><span>Executive Summary</span></div>
+  </section>
+
+  <section class="page">
+    <div class="page-head"><div><div class="eyebrow">Background</div><h2>문제는 주문 이후가 아니라 결제 직전입니다</h2><p class="lead">음식 주문앱에서 사용자가 가장 예민한 순간은 돈을 내기 직전입니다.</p></div><div class="page-num">03</div></div>
+    <div class="grid-2">
+      <div><div class="callout">사용자는 더 많은 추천보다, 지금 담은 주문이 제대로 끝날지 알고 싶어합니다.</div><div class="body"><p>쿠폰이 빠지고, 금액이 바뀌고, 주소나 배달 가능 조건이 뒤늦게 걸리면 사용자는 앱 전체를 의심합니다.</p><p>고객센터는 이미 실패한 주문을 처리합니다. 안심주문 AI는 한 발 앞에서 그 실패를 줄이는 쪽에 가깝습니다.</p></div></div>
+      <div class="figure" style="margin-top:0"><img src="./assets/sources/source-yogiyo-ai-ux.png" alt="요기요 AI 기반 앱 UI UX 개편 공식 뉴스룸 스크린샷"><div class="caption">근거 이미지: 요기요 AI 기반 앱 UI/UX 개편 공식 뉴스룸. 출처: https://www.wesang.com/newsroom/press?nid=477&page=21</div></div>
+    </div>
+    <div class="grid-3" style="margin-top:16px">
+      <div class="card"><h3>사용자 불편</h3><div class="body">결제 실패, 쿠폰 조건 불일치, 금액 변경, 주소 오류는 사용자가 바로 느끼는 불편입니다.</div></div>
+      <div class="card"><h3>요기요 손실</h3><div class="body">결제 직전 이탈, CS 문의, 쿠폰 불신, 프로모션 효율 저하로 이어집니다.</div></div>
+      <div class="card"><h3>AI 개입 지점</h3><div class="body">실패 직전의 맥락을 모아 위험을 판단하고, 사용자가 바로 할 수 있는 행동을 보여줍니다.</div></div>
+    </div>
+    <div class="footer-note"><span>기획 배경</span><span>사후 대응에서 사전 예방으로</span></div>
+  </section>
+
+  <section class="page">
+    <div class="page-head"><div><div class="eyebrow">Evidence</div><h2>데이터가 가리킨 1순위 과제</h2><p class="lead">수집 데이터에서 “앱/결제/쿠폰 오류”가 가장 먼저 다룰 만한 과제로 나왔습니다.</p></div><div class="page-num">04</div></div>
+    <div class="grid-2">
+      <div class="card soft"><h3>분석 데이터 구성</h3><div class="body"><p>Google Play 리뷰 1,080건, Reddit 316건, DCInside 360건 등 총 1,756건을 수집해 라벨링했습니다.</p><p>그중 앱/결제/쿠폰 오류는 240건입니다. 전부 pain 또는 want 신호로 분류됐습니다.</p></div></div>
+      <div class="card"><h3>선정 기준</h3><div class="bullets"><div class="bullet">사용자 불편 빈도와 강도</div><div class="bullet">요기요의 주문 완료율과 CS에 미치는 영향</div><div class="bullet">AI 적용 필요성</div><div class="bullet">MVP 구현 난이도와 즉시 적용 가능성</div></div></div>
+    </div>
+    <div class="bar-chart">
+      <div class="bar-row"><span>앱/결제/쿠폰 오류</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><b>240</b></div>
+      <div class="bar-row"><span>리뷰/품질/가게 신뢰</span><div class="bar-track"><div class="bar-fill" style="width:78%"></div></div><b>187</b></div>
+      <div class="bar-row"><span>가격/배달비/혜택</span><div class="bar-track"><div class="bar-fill" style="width:71%"></div></div><b>171</b></div>
+      <div class="bar-row"><span>환불/취소/고객센터</span><div class="bar-track"><div class="bar-fill" style="width:65%"></div></div><b>157</b></div>
+      <div class="bar-row"><span>배달 신뢰/시간/누락</span><div class="bar-track"><div class="bar-fill" style="width:58%"></div></div><b>140</b></div>
+    </div>
+    <div class="callout red">선정 결론: 결제 직전 오류 방지는 사용자 불편과 요기요의 사업 성과가 가장 가까이 만나는 지점입니다.</div>
+    <div class="caption" style="border:1px solid var(--line);border-radius:8px;margin-top:12px">데이터 출처: 프로젝트 내 수집·라벨링 데이터셋(outputs/food_delivery_research). 원천 범주: Google Play 리뷰, Reddit, DCInside. 공개 사용자 반응 기반 분석 결과이며, 실제 적용 전 내부 데이터 검증이 필요합니다.</div>
+    <div class="footer-note"><span>데이터 기반 문제 정의</span><span>n=1,756</span></div>
+  </section>
+
+  <section class="page">
+    <div class="page-head"><div><div class="eyebrow">Service Concept</div><h2>서비스 컨셉: 결제 전 AI 안전망</h2><p class="lead">안심주문 AI는 결제 화면 위에 얹히는 작은 문제 해결 카드입니다.</p></div><div class="page-num">05</div></div>
+    <div class="journey"><div class="step"><div class="step-num">01</div><b>장바구니</b><span>결제 전 주문 맥락 생성</span></div><div class="step"><div class="step-num">02</div><b>AI 사전 점검</b><span>쿠폰·금액·주소·매장 점검</span></div><div class="step"><div class="step-num">03</div><b>위험 판단</b><span>위험도와 원인 산출</span></div><div class="step"><div class="step-num">04</div><b>해결 CTA</b><span>메뉴 추가, 쿠폰 변경 등 제안</span></div><div class="step"><div class="step-num">05</div><b>결제 완료</b><span>결과 로그 저장</span></div></div>
+    <div class="grid-2"><div class="card"><h3>Before</h3><div class="body">사용자는 결제 버튼을 누른 뒤에야 쿠폰 실패, 금액 변경, 주소 오류를 봅니다. 이유를 찾는 동안 주문 의지가 식습니다.</div></div><div class="card soft"><h3>After</h3><div class="body">AI가 결제 전에 위험을 알려주고 해결 버튼을 붙입니다. 사용자는 바로 고치고 다시 결제로 갑니다.</div></div></div>
+    <div class="grid-2" style="margin-top:16px"><div class="safe-card"><span class="badge">예시 화면</span><h3>주의 필요</h3><p>쿠폰 최소 주문금액이 2,000원 부족합니다. 메뉴를 추가하면 5,000원 쿠폰을 적용할 수 있어요.</p><div class="safe-line">CTA · 메뉴 추가하고 혜택 적용</div></div><div class="card"><h3>사용자 가치</h3><div class="bullets"><div class="bullet">결제 전 불안 감소</div><div class="bullet">오류 원인과 해결 방법을 즉시 이해</div><div class="bullet">쿠폰·할인 혜택에 대한 신뢰 회복</div><div class="bullet">고객센터로 가지 않고 스스로 해결하는 주문 경험</div></div></div></div>
+    <div class="footer-note"><span>서비스 컨셉</span><span>Checkout Safety Net</span></div>
+  </section>
+
+  <section class="page">
+    <div class="page-head"><div><div class="eyebrow">Core Features</div><h2>주요 기능은 AI와 룰을 분리해 설계합니다</h2><p class="lead">돈과 정책은 룰이 판단하고, AI는 설명과 우선순위를 맡습니다. 그래야 안전합니다.</p></div><div class="page-num">06</div></div>
+    <div class="grid-3"><div class="card"><h3>1. 주문 사전 점검</h3><div class="body">쿠폰 조건, 최소 주문금액, 멤버십 혜택, 주소, 배달 가능 여부, 매장 상태를 확인합니다.</div></div><div class="card"><h3>2. 위험 점수화</h3><div class="body">과거 오류, 리뷰 라벨, 주문 맥락을 보고 실패 가능성을 low/medium/high로 나눕니다.</div></div><div class="card"><h3>3. AI 설명 생성</h3><div class="body">사용자가 바로 이해할 수 있는 1~2문장 설명과 해결 행동을 만듭니다.</div></div></div>
+    <div class="grid-3" style="margin-top:12px"><div class="card"><h3>4. 해결 CTA 추천</h3><div class="body">메뉴 추가, 쿠폰 변경, 주소 확인, 결제수단 변경, 다른 가게 보기 같은 버튼을 보여줍니다.</div></div><div class="card"><h3>5. 근거 검색</h3><div class="body">정책, FAQ, 과거 오류, 유사 리뷰를 찾아 설명의 근거로 씁니다.</div></div><div class="card"><h3>6. 운영 로그</h3><div class="body">경고 노출, CTA 클릭, 주문 성공/실패를 기록해 다음 개선에 씁니다.</div></div></div>
+    <table class="stack-table"><thead><tr><th>구분</th><th>룰 기반으로 처리</th><th>AI로 처리</th><th>이유</th></tr></thead><tbody><tr><td>쿠폰/금액</td><td>최소금액, 중복 조건, 적용 기간</td><td>사용자 설명 문구</td><td>금액 판단은 오차가 없어야 함</td></tr><tr><td>주문 위험</td><td>매장 상태, 주소 유효성</td><td>실패 위험 스코어링</td><td>복합 맥락은 모델 판단이 유리</td></tr><tr><td>정책 안내</td><td>확정 정책 ID</td><td>RAG 기반 유사 사례 검색</td><td>설명 근거와 최신성 확보</td></tr><tr><td>행동 제안</td><td>허용 CTA 후보</td><td>상황별 CTA 우선순위</td><td>가장 짧은 해결 경로 제시</td></tr></tbody></table>
+    <div class="footer-note"><span>주요 기능</span><span>정확도는 룰로, 이해도는 AI로</span></div>
+  </section>
+
+  <section class="page">
+    <div class="page-head"><div><div class="eyebrow">Oracle Fit</div><h2>Oracle/OCI는 장식이 아니라 실행 구조입니다</h2><p class="lead">실시간 체크 API부터 모델 배포, 근거 검색, 설명 생성, 운영 로그까지 OCI로 한 줄에 묶습니다.</p></div><div class="page-num">07</div></div>
+    <div class="arch"><div class="arch-box red">요기요 앱<br>결제 화면</div><div class="arch-arrow"></div><div class="arch-box blue">OCI API Gateway<br>/safe-order/check</div><div class="arch-box blue">Risk Orchestrator<br>OCI Functions/OKE</div></div>
+    <div class="arch" style="grid-template-columns:repeat(4,1fr);margin-top:10px"><div class="arch-box">Oracle Autonomous DB<br>주문·쿠폰·이벤트</div><div class="arch-box">OCI Data Science<br>위험 모델 배포</div><div class="arch-box">Oracle AI Vector Search<br>정책·FAQ·유사 사례</div><div class="arch-box green">OCI Generative AI<br>설명·CTA 생성</div></div>
+    <div class="chip-list"><span class="chip">API Gateway</span><span class="chip">Functions / OKE</span><span class="chip">Autonomous Database</span><span class="chip">Data Science Model Deployment</span><span class="chip">AI Vector Search</span><span class="chip">Generative AI</span><span class="chip">Logging / Monitoring</span></div>
+    <table class="stack-table"><thead><tr><th>OCI 서비스</th><th>안심주문 AI에서의 역할</th><th>설득 포인트</th></tr></thead><tbody><tr><td>Autonomous Database</td><td>쿠폰 룰, 주문 맥락, 이벤트 로그 저장</td><td>거래 데이터를 안정적으로 다룸</td></tr><tr><td>OCI Data Science</td><td>주문 실패 위험 모델을 HTTP 엔드포인트로 배포</td><td>예측 결과를 제품 API로 연결</td></tr><tr><td>AI Vector Search</td><td>정책·FAQ·과거 오류·리뷰 유사 사례 검색</td><td>키워드가 아니라 의미로 근거를 찾음</td></tr><tr><td>Generative AI</td><td>사용자용 설명과 CTA 문구 생성</td><td>판단자가 아니라 설명자로 안전하게 사용</td></tr><tr><td>API Gateway + Functions</td><td>앱에서 호출 가능한 체크 API 구성</td><td>해커톤 MVP와 운영 확장에 모두 맞음</td></tr></tbody></table>
+    <div class="source-grid"><div class="source-card"><img src="./assets/sources/source-oci-genai.png" alt="OCI Generative AI 공식 문서"><div>출처: OCI Generative AI 공식 문서, https://docs.oracle.com/en-us/iaas/Content/generative-ai/home.htm</div></div><div class="source-card"><img src="./assets/sources/source-oracle-vector-search.png" alt="Oracle AI Vector Search 공식 문서"><div>출처: Oracle AI Vector Search 공식 문서, https://docs.oracle.com/en/database/oracle/oracle-database/26/vecse/overview-ai-vector-search.html</div></div></div>
+    <div class="footer-note"><span>Oracle/OCI 활용 방안</span><span>AI 기능별 서비스 매핑</span></div>
+  </section>
+
+  <section class="page">
+    <div class="page-head"><div><div class="eyebrow">MVP Plan</div><h2>해커톤에서 바로 만들 수 있는 범위</h2><p class="lead">P0는 결제 전 체크 API와 카드 UI입니다. 모든 문제를 한 번에 풀지 않고, 결제 직전 실패부터 줄입니다.</p></div><div class="page-num">08</div></div>
+    <div class="grid-2"><div class="card soft"><h3>MVP 포함 범위</h3><div class="bullets"><div class="bullet">결제 직전 /safe-order/check API</div><div class="bullet">쿠폰·금액·주소·매장 상태 룰 엔진</div><div class="bullet">리뷰/오류 라벨 기반 위험 분류 모델</div><div class="bullet">RAG 기반 정책/FAQ 근거 검색</div><div class="bullet">LLM 설명 문구와 CTA 생성</div><div class="bullet">결과 카드 UI와 이벤트 로깅</div></div></div><div class="card"><h3>MVP 제외 범위</h3><div class="bullets"><div class="bullet">실제 결제 승인 로직 변경</div><div class="bullet">모든 사장님/라이더 운영 이슈 자동 해결</div><div class="bullet">개인정보 기반 과도한 개인화</div><div class="bullet">LLM이 금액·정책을 직접 판정하는 구조</div></div></div></div>
+    <table class="stack-table"><thead><tr><th>단계</th><th>개발 산출물</th><th>사용 기술</th><th>검증 방법</th></tr></thead><tbody><tr><td>1주차</td><td>데이터 스키마·룰 엔진·UI 목업</td><td>FastAPI, SQLite/PostgreSQL</td><td>샘플 주문 케이스 통과율</td></tr><tr><td>2주차</td><td>위험 분류 모델·RAG 검색</td><td>scikit-learn, FAISS/Vector Search</td><td>라벨별 precision/recall</td></tr><tr><td>3주차</td><td>OCI 연동 API·GenAI 설명</td><td>OCI Functions, GenAI, Data Science</td><td>응답시간, 설명 정확성</td></tr><tr><td>4주차</td><td>데모·A/B 측정 설계·운영 로그</td><td>Logging/Monitoring</td><td>KPI 대시보드와 시나리오 데모</td></tr></tbody></table>
+    <div class="figure"><img src="./assets/sources/source-oci-data-science.png" alt="OCI Data Science Model Deployment 공식 문서 스크린샷"><div class="caption">근거 이미지: OCI Data Science Model Deployments 공식 문서. 출처: https://docs.oracle.com/iaas/data-science/using/model-dep-about.htm</div></div>
+    <div class="footer-note"><span>MVP 계획</span><span>4주 안에 데모 가능한 범위로 제한</span></div>
+  </section>
+
+  <section class="page">
+    <div class="page-head"><div><div class="eyebrow">Business Impact</div><h2>KPI는 주문 완료율 중심으로 설계합니다</h2><p class="lead">성과는 “AI를 썼다”가 아니라 결제 직전 이탈과 CS가 실제로 줄었는지로 봐야 합니다.</p></div><div class="page-num">09</div></div>
+    <div class="kpi-wrap"><img src="./assets/images/kpi-impact-generated.png" alt="GPT로 생성한 KPI 임팩트 도식 배경"><div class="kpi-label one">주문 완료율 상승</div><div class="kpi-label two">결제 이탈률 감소</div><div class="kpi-label three">CS 문의 감소</div><div class="kpi-label four">프로모션 ROI 개선</div></div>
+    <div class="caption" style="border:1px solid var(--line);border-top:0;border-radius:0 0 8px 8px">도식 이미지: OpenAI GPT 이미지 생성으로 제작한 KPI 임팩트 배경. 라벨은 PDF 본문에서 직접 오버레이했습니다.</div>
+    <div class="grid-2" style="margin-top:16px"><div class="card"><h3>A/B 테스트 설계</h3><div class="bullets"><div class="bullet">Control: 기존 결제 화면</div><div class="bullet">Treatment A: 룰 기반 안심주문 카드</div><div class="bullet">Treatment B: 룰 + AI 설명 + CTA</div><div class="bullet">Primary KPI: 결제 진입 대비 주문 완료율</div><div class="bullet">Guardrail: 경고 노출 후 결제 포기율</div></div></div><div class="card soft"><h3>사업성과 계산식</h3><div class="body"><p><span class="accent">추가 주문 수</span> = 결제 진입 세션 × 안심주문 노출군 × 전환율 상승분</p><p><span class="accent">CS 절감</span> = 쿠폰/결제/취소 문의 수 × 예방 가능 비율 × 건당 처리비용</p><p><span class="accent">프로모션 ROI</span> = 쿠폰 사용 성공률 상승분 × 재주문 방어 효과</p></div></div></div>
+    <div class="metric-row"><div class="metric"><strong>+CVR</strong><span>결제 진입 대비 주문 완료율</span></div><div class="metric"><strong>-Drop</strong><span>결제 직전 이탈률</span></div><div class="metric"><strong>-CS</strong><span>쿠폰·결제 문의 수</span></div><div class="metric"><strong>+ROI</strong><span>프로모션 실사용 효율</span></div></div>
+    <div class="footer-note"><span>KPI 및 기대효과</span><span>Generated diagram + measurable metrics</span></div>
+  </section>
+
+  <section class="page">
+    <div class="page-head"><div><div class="eyebrow">Risk Control</div><h2>AI 리스크는 구조적으로 통제합니다</h2><p class="lead">돈과 혜택이 걸린 화면입니다. 그래서 LLM은 판단자가 아니라 설명자로만 둡니다.</p></div><div class="page-num">10</div></div>
+    <table class="stack-table"><thead><tr><th>리스크</th><th>대응 설계</th><th>심사위원에게 줄 메시지</th></tr></thead><tbody><tr><td>잘못된 경고</td><td>확정 오류와 추정 위험을 UI에서 구분</td><td>알림이 전환을 방해하지 않게 함</td></tr><tr><td>LLM 환각</td><td>금액·정책 판단은 DB/룰 엔진만 수행, LLM은 설명만 생성</td><td>거래 판단의 신뢰도를 지킴</td></tr><tr><td>개인정보 우려</td><td>사용자 식별자를 제거한 이벤트 로그만 학습에 사용</td><td>최소 데이터 원칙을 지킴</td></tr><tr><td>데이터 부족</td><td>MVP는 룰 기반 + 공개 리뷰 라벨 데이터로 시작, 내부 데이터로 보정</td><td>지금 만들 수 있고 나중에 고도화 가능</td></tr><tr><td>운영 복잡도</td><td>Logging/Monitoring으로 노출, 클릭, 주문 성공을 추적</td><td>출시 후 개선 루프가 보임</td></tr></tbody></table>
+    <div class="grid-3" style="margin-top:16px"><div class="card"><h3>사용자 효과</h3><div class="body">결제 전 오류 원인을 알고 바로 고쳐 주문 실패 경험을 줄입니다.</div></div><div class="card"><h3>요기요 효과</h3><div class="body">주문 완료율, CS, 쿠폰 신뢰, 프로모션 ROI를 함께 개선할 수 있습니다.</div></div><div class="card"><h3>Oracle 효과</h3><div class="body">GenAI, Vector Search, Data Science, Database를 실제 커머스 문제에 붙인 사례가 됩니다.</div></div></div>
+    <div class="callout">최종 USP: 주문 실패 이후의 CS를 줄이는 것이 아니라, 주문 실패 자체를 결제 전에 줄이는 요기요형 AI 안전망.</div>
+    <div class="footer-note"><span>리스크와 기대효과</span><span>LLM은 설명, 룰/DB는 판단</span></div>
+  </section>
+
+  <section class="page">
+    <div class="page-head"><div><div class="eyebrow">Sources</div><h2>출처 및 첨부 근거</h2><p class="lead">외부 이미지는 공식 페이지 스크린샷으로 사용하고, 페이지 안에 출처 URL을 함께 표기했습니다.</p></div><div class="page-num">11</div></div>
+    <div class="source-grid">
+      <div class="source-card"><img src="./assets/sources/source-hackathon.png" alt=""><div>요기요 X 오라클 해커톤 공식 안내: https://wesangcareer.ninehire.site/yogiyo_hackathon</div></div>
+      <div class="source-card"><img src="./assets/sources/source-yogiyo-ai-ux.png" alt=""><div>위대한상상 뉴스룸, 요기요 AI 기반 UI/UX 개편: https://www.wesang.com/newsroom/press?nid=477&page=21</div></div>
+      <div class="source-card"><img src="./assets/sources/source-oci-genai.png" alt=""><div>OCI Generative AI 공식 문서: https://docs.oracle.com/en-us/iaas/Content/generative-ai/home.htm</div></div>
+      <div class="source-card"><img src="./assets/sources/source-oracle-vector-search.png" alt=""><div>Oracle AI Vector Search 공식 문서: https://docs.oracle.com/en/database/oracle/oracle-database/26/vecse/overview-ai-vector-search.html</div></div>
+      <div class="source-card"><img src="./assets/sources/source-oci-data-science.png" alt=""><div>OCI Data Science Model Deployments 공식 문서: https://docs.oracle.com/iaas/data-science/using/model-dep-about.htm</div></div>
+      <div class="source-card"><img src="./assets/images/kpi-impact-generated.png" alt=""><div>OpenAI GPT 이미지 생성: KPI 임팩트 도식 배경. 외부 로고/브랜드명/문자 없이 제작.</div></div>
+    </div>
+    <div class="card soft" style="margin-top:16px"><h3>프로젝트 데이터 출처</h3><div class="body"><p>사용자 니즈 분석 수치와 라벨링 결과는 프로젝트 내 산출물 `outputs/food_delivery_research`를 기준으로 작성했습니다.</p><p>원천 범주는 Google Play 리뷰, Reddit, DCInside입니다. 공개 사용자 반응 기반의 탐색적 분석이므로, 실제 출시 전에는 요기요 내부 주문·CS·프로모션 로그로 검증해야 합니다.</p></div></div>
+    <div class="callout red">요기요 안심주문 AI는 “추천을 더 잘하는 AI”가 아니라 “주문이 실패하지 않도록 돕는 AI”입니다.</div>
+    <div class="footer-note"><span>출처</span><span>공식 자료 + 프로젝트 수집 데이터 + GPT 생성 도식</span></div>
+  </section>
+</body>
+</html>

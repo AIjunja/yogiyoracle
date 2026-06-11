@@ -1,0 +1,12 @@
+﻿01 cover hero with phone mock
+02 official-direction three wide cards
+03 problem map around checkout screen
+04 data metric rail + horizontal bars
+05 before/after process split
+06 product UI mock dominant card
+07 architecture flow
+08 MVP-to-OCI matrix
+09 business impact equations
+10 four-week roadmap
+11 risk-control two-column board
+12 final statement with mini card

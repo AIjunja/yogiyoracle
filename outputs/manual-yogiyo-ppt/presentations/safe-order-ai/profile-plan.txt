@@ -1,0 +1,8 @@
+﻿Task mode: create
+Primary deck-profile: product-platform
+Secondary profile gates: engineering-platform, gtm-growth
+Required proof objects: pain-point evidence, user journey, product UI mock, OCI architecture, tech stack, business impact, roadmap, risk controls
+Source/asset requirements: use official Yogiyo/Wesang source links from outputs/yogiyo_official_source_list.md; use Noto Sans KR from local Windows fonts and YDS font source; do not fabricate Yogiyo logo
+Brand constraints: use Yogiyo red, black, white; OCI layers in blue; avoid fake logo or mascot
+QA gates: 12 slides, varied layouts, no generic feature-card sequence, architecture labels concrete, source footer on evidence slides
+Known missing inputs: official editable Yogiyo logo asset not provided; deck uses text wordmark and color cues instead

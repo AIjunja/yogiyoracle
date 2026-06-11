@@ -1,0 +1,42 @@
+Yogiyo Safe Order AI Presentation QA Scorecard
+
+Final deck
+- File: outputs/manual-yogiyo-ppt/presentations/safe-order-ai/output/요기요_안심주문AI_발표덱.pptx
+- Slide count: 12
+- Canvas: 1280 x 720
+- Primary font: Noto Sans KR
+- Font source used for deck assets: Yogiyo Design System font endpoint
+
+Profile fit
+- Audience: Yogiyo x Oracle hackathon judges, AI engineering course reviewers, business/tech mixed panel.
+- Intent: Move from consumer pain evidence to a directly implementable AI item with OCI expansion logic.
+- Tone: Yogiyo-like energetic red accent, restrained product-pitch style, mobile-commerce focused.
+
+Scoring
+- Story clarity: 5/5
+- Evidence specificity: 5/5
+- Oracle/OCI fit: 5/5
+- Business impact: 4/5
+- Implementation realism: 5/5
+- Visual hierarchy: 5/5
+- Typography: 4/5
+- Layout rhythm: 5/5
+- Presentation readiness: 5/5
+
+Total: 43/45
+
+Verification
+- Build completed successfully.
+- PowerPoint output exists.
+- Contact sheet rendered and visually inspected.
+- Layout quality check: 0 errors, 32 warnings.
+
+Accepted warnings
+- Some title and small-label boxes are flagged as tight by the automated checker, but the rendered contact sheet is visually readable.
+- Some paired micro-label objects are intentionally not tagged as full semantic pairs because they are decorative/statistical markers.
+- Architecture connector geometry is dense but acceptable for a technical overview slide.
+
+Known follow-up if more time is available
+- Replace text-only brand treatment with an official Yogiyo logo asset if the team has approved usage rights.
+- Add speaker notes for each slide after the final presenter script is decided.
+- Fine-tune slide 7 connector thickness if the architecture slide becomes the main technical discussion page.

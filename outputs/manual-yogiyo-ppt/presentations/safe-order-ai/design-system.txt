@@ -1,0 +1,12 @@
+﻿Slide size: 1280x720
+Typeface: Noto Sans KR for all Korean text; Roboto only for API/code fragments if needed.
+Palette: Yogiyo Red #FA0050, Ink #111111, White #FFFFFF, Surface #F7F7F8, Line #E5E7EB, OCI Blue #2563EB, Benefit Yellow #FFCC33, Success Green #16A34A, Warning Orange #F97316.
+Background: primarily white with warm-gray bands; use red as accent not full-page default.
+Typography: cover 52-64px bold, slide claims 32-42px bold, body 17-22px, captions 10-12px.
+Chart grammar: direct labels, one red highlight, neutral remaining bars, no heavy legends.
+Diagram grammar: Yogiyo/app nodes red, OCI/infra nodes blue, data nodes gray, result nodes green.
+Containers: square or 8px radius max, thin line #E5E7EB, generous padding.
+Footer: small gray source text at bottom left, page marker bottom right.
+Brand assets: no fabricated official logo; use text wordmark 'yogiyo' and brand color cues only.
+Layout families: hero product UI, keyword cards, problem map, metric proof, before/after flow, UI mock, architecture, matrix, impact board, roadmap, risk split, closing statement.
+Banned motifs: robot/brain/circuit stock imagery, fake app logo, decorative blobs, red-only monotone slides.

@@ -1,0 +1,16 @@
+﻿Thesis: 요기요 안심주문 AI는 결제 직전 주문 실패를 예방해 앱 경험과 사업성과를 동시에 개선하는 OCI 기반 체크아웃 안전망이다.
+Audience: 요기요 X 오라클 해커톤 심사위원, MS AI 엔지니어 과정 팀원
+Arc: 공식 방향성 -> 사용자 데이터 문제 -> 안심주문 AI UX -> OCI 아키텍처 -> 구현/사업성 -> 리스크 통제 -> 결론
+
+01 Cover: 결제 직전 주문 실패를 막는 AI 안전망 / product UI hero / project docs
+02 Official direction: 요기요는 더 빠르고 쉬운 주문 경험으로 가고 있다 / 3 keyword cards / Wesang newsroom
+03 Problem: 주문 실패는 결제 직전에 이미 예고된다 / checkout pain map / labeled data
+04 Evidence: 1,756건 중 바로 개입 가능한 지점은 체크아웃 오류였다 / metric cards + ranked bars / labeled data
+05 Solution: 결제 전 AI 사전점검이 실패 이후 CS를 줄인다 / before-after flow / PRD
+06 UX: 경고가 아니라 해결 행동을 제안한다 / safe-order card mock / PRD
+07 OCI Architecture: OCI는 실시간 주문 점검 인프라로 쓰인다 / architecture diagram / Oracle docs
+08 Tech Stack: MVP는 가볍게, 본선에서는 OCI로 확장한다 / MVP-to-OCI matrix / PRD
+09 Business: 주문 완료율, CS 비용, 혜택 신뢰도를 동시에 건드린다 / impact equation board / business doc
+10 Roadmap: 4주 안에 작동하는 체크아웃 AI 데모를 만든다 / timeline / PRD
+11 Risk: AI가 판단하지 않고, AI가 설명한다 / risk-control split / PRD
+12 Closing: 사후 고객센터가 아니라 결제 전 AI 안전망 / final statement + CTA card / project thesis

@@ -2,6 +2,8 @@ __pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
+node_modules/
+**/node_modules/
 
 # Local/temporary render QA outputs
 outputs/**/rendered_pages*/
