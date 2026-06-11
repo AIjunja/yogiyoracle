@@ -1,0 +1,28 @@
+{
+  "collected_at": "2026-06-11T06:06:33.397348+00:00",
+  "privacy_note": "Public reviews only. User names, profile images, and direct account identifiers are intentionally not stored.",
+  "apps": {
+    "yogiyo": {
+      "display_name": "요기요",
+      "package": "com.fineapp.yogiyo",
+      "rows": 360,
+      "csv": "C:\\Users\\EL061\\Documents\\MS AI 엔지니어 과정의 모든 것\\outputs\\food_delivery_research\\google_play_yogiyo_reviews.csv",
+      "json": "C:\\Users\\EL061\\Documents\\MS AI 엔지니어 과정의 모든 것\\outputs\\food_delivery_research\\google_play_yogiyo_reviews.json"
+    },
+    "baemin": {
+      "display_name": "배달의민족",
+      "package": "com.sampleapp",
+      "rows": 360,
+      "csv": "C:\\Users\\EL061\\Documents\\MS AI 엔지니어 과정의 모든 것\\outputs\\food_delivery_research\\google_play_baemin_reviews.csv",
+      "json": "C:\\Users\\EL061\\Documents\\MS AI 엔지니어 과정의 모든 것\\outputs\\food_delivery_research\\google_play_baemin_reviews.json"
+    },
+    "coupang_eats": {
+      "display_name": "쿠팡이츠",
+      "package": "com.coupang.mobile.eats",
+      "rows": 360,
+      "csv": "C:\\Users\\EL061\\Documents\\MS AI 엔지니어 과정의 모든 것\\outputs\\food_delivery_research\\google_play_coupang_eats_reviews.csv",
+      "json": "C:\\Users\\EL061\\Documents\\MS AI 엔지니어 과정의 모든 것\\outputs\\food_delivery_research\\google_play_coupang_eats_reviews.json"
+    }
+  },
+  "combined_rows": 1080
+}

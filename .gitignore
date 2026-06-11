@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Local/temporary render QA outputs
+outputs/**/rendered_pages*/
+outputs/**/contact_sheet*.png
+outputs/yogipick_render/
+outputs/yogipick_pdf_pages/
+
+# Local agent metadata
+.superpowers/

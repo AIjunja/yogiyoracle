@@ -1,0 +1,13 @@
+{
+  "collected_at": "2026-06-11T06:26:48.708190+00:00",
+  "privacy_note": "Public pages only. User names, profile images, and account identifiers are intentionally not stored.",
+  "sources": {
+    "reddit": {
+      "rows": 46
+    },
+    "dcinside": {
+      "rows": 360
+    }
+  },
+  "combined_rows": 406
+}

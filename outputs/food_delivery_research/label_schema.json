@@ -1,0 +1,88 @@
+{
+  "method": "rule_based_v1",
+  "note": "Public user voice data labeled with deterministic keyword/theme rules. Intended for exploratory product research, not ground-truth ML training without manual validation.",
+  "labels": {
+    "price_fee_benefit": {
+      "ko": "가격/배달비/혜택",
+      "themes": [
+        "price_promo_fee"
+      ],
+      "opportunity": "AI 최종금액·혜택 최적화"
+    },
+    "delivery_reliability": {
+      "ko": "배달 신뢰/시간/누락",
+      "themes": [
+        "delivery_reliability"
+      ],
+      "opportunity": "AI 배달 리스크 예측·회복 도우미"
+    },
+    "issue_resolution": {
+      "ko": "환불/취소/고객센터",
+      "themes": [
+        "refund_support_cancel"
+      ],
+      "opportunity": "AI 문제 해결·환불 안내 도우미"
+    },
+    "checkout_app_reliability": {
+      "ko": "앱/결제/쿠폰 오류",
+      "themes": [
+        "app_payment_bug"
+      ],
+      "opportunity": "AI 주문 전 체크아웃 오류 방지"
+    },
+    "app_usability_ui": {
+      "ko": "앱 사용성/UI",
+      "themes": [],
+      "opportunity": "AI 사용성 진단·주문 흐름 개선"
+    },
+    "driver_workflow_earnings": {
+      "ko": "배달기사 업무/수익/배차",
+      "themes": [],
+      "opportunity": "AI 배차·운행 경험 개선"
+    },
+    "review_trust_quality": {
+      "ko": "리뷰/품질/가게 신뢰",
+      "themes": [
+        "review_quality_trust"
+      ],
+      "opportunity": "AI 리뷰 신뢰 요약·품질 설명"
+    },
+    "menu_discovery": {
+      "ko": "메뉴 탐색/추천",
+      "themes": [
+        "discovery_recommendation"
+      ],
+      "opportunity": "AI 상황형 메뉴 추천"
+    },
+    "membership_benefit": {
+      "ko": "멤버십/구독 혜택",
+      "themes": [
+        "membership_subscription"
+      ],
+      "opportunity": "AI 멤버십 혜택 설명·적용 점검"
+    },
+    "general_positive_experience": {
+      "ko": "일반 긍정 경험",
+      "themes": [],
+      "opportunity": "강점 유지·리텐션 메시지"
+    },
+    "other": {
+      "ko": "기타/분류 보류",
+      "themes": [
+        "other"
+      ],
+      "opportunity": "추가 검수 필요"
+    }
+  },
+  "columns": {
+    "primary_need_label": "Main user need or pain category.",
+    "secondary_need_labels": "Additional categories detected in the same text.",
+    "opportunity_area": "Hackathon/product opportunity mapped from the primary label.",
+    "sentiment_label": "negative, mixed, neutral, or positive.",
+    "severity_label": "high, medium, or low based on rating and issue keywords.",
+    "request_type": "pain_point, want_request, positive_signal, or neutral_discussion.",
+    "actor_type": "customer, courier_or_driver, merchant_or_owner, or unknown.",
+    "app_mentions": "Apps inferred from source metadata and text.",
+    "label_confidence": "Heuristic confidence score from 0 to 1."
+  }
+}

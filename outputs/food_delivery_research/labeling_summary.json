@@ -1,0 +1,214 @@
+{
+  "rows": 1756,
+  "primary_need_label": {
+    "other": 456,
+    "general_positive_experience": 280,
+    "checkout_app_reliability": 240,
+    "review_trust_quality": 187,
+    "price_fee_benefit": 171,
+    "issue_resolution": 157,
+    "delivery_reliability": 140,
+    "driver_workflow_earnings": 47,
+    "app_usability_ui": 46,
+    "menu_discovery": 24,
+    "membership_benefit": 8
+  },
+  "source": {
+    "google_play": 1080,
+    "dcinside": 360,
+    "reddit": 316
+  },
+  "sentiment_label": {
+    "positive": 875,
+    "neutral": 462,
+    "negative": 371,
+    "mixed": 48
+  },
+  "severity_label": {
+    "low": 1133,
+    "medium": 364,
+    "high": 259
+  },
+  "request_type": {
+    "positive_signal": 731,
+    "pain_point": 583,
+    "neutral_discussion": 307,
+    "want_request": 135
+  },
+  "actor_type": {
+    "customer": 1189,
+    "courier_or_driver": 295,
+    "unknown": 254,
+    "merchant_or_owner": 18
+  },
+  "opportunity_area": {
+    "추가 검수 필요": 456,
+    "강점 유지·리텐션 메시지": 280,
+    "AI 주문 전 체크아웃 오류 방지": 240,
+    "AI 리뷰 신뢰 요약·품질 설명": 187,
+    "AI 최종금액·혜택 최적화": 171,
+    "AI 문제 해결·환불 안내 도우미": 157,
+    "AI 배달 리스크 예측·회복 도우미": 140,
+    "AI 배차·운행 경험 개선": 47,
+    "AI 사용성 진단·주문 흐름 개선": 46,
+    "AI 상황형 메뉴 추천": 24,
+    "AI 멤버십 혜택 설명·적용 점검": 8
+  },
+  "by_source_label": {
+    "google_play": {
+      "general_positive_experience": 278,
+      "other": 257,
+      "review_trust_quality": 167,
+      "checkout_app_reliability": 96,
+      "price_fee_benefit": 86,
+      "delivery_reliability": 81,
+      "issue_resolution": 59,
+      "app_usability_ui": 31,
+      "menu_discovery": 20,
+      "membership_benefit": 5
+    },
+    "reddit": {
+      "other": 131,
+      "delivery_reliability": 46,
+      "checkout_app_reliability": 37,
+      "driver_workflow_earnings": 34,
+      "issue_resolution": 33,
+      "price_fee_benefit": 13,
+      "review_trust_quality": 9,
+      "app_usability_ui": 9,
+      "membership_benefit": 2,
+      "general_positive_experience": 2
+    },
+    "dcinside": {
+      "checkout_app_reliability": 107,
+      "price_fee_benefit": 72,
+      "other": 68,
+      "issue_resolution": 65,
+      "delivery_reliability": 13,
+      "driver_workflow_earnings": 13,
+      "review_trust_quality": 11,
+      "app_usability_ui": 6,
+      "menu_discovery": 4,
+      "membership_benefit": 1
+    }
+  },
+  "by_app_or_section_label": {
+    "요기요": {
+      "other": 76,
+      "general_positive_experience": 72,
+      "checkout_app_reliability": 59,
+      "review_trust_quality": 43,
+      "price_fee_benefit": 33,
+      "delivery_reliability": 26,
+      "issue_resolution": 24,
+      "app_usability_ui": 19,
+      "menu_discovery": 7,
+      "membership_benefit": 1
+    },
+    "배달의민족": {
+      "review_trust_quality": 105,
+      "other": 74,
+      "general_positive_experience": 64,
+      "delivery_reliability": 32,
+      "issue_resolution": 28,
+      "price_fee_benefit": 19,
+      "checkout_app_reliability": 19,
+      "menu_discovery": 9,
+      "app_usability_ui": 6,
+      "membership_benefit": 4
+    },
+    "쿠팡이츠": {
+      "general_positive_experience": 142,
+      "other": 107,
+      "price_fee_benefit": 34,
+      "delivery_reliability": 23,
+      "review_trust_quality": 19,
+      "checkout_app_reliability": 18,
+      "issue_resolution": 7,
+      "app_usability_ui": 6,
+      "menu_discovery": 4
+    },
+    "doordash": {
+      "other": 18,
+      "delivery_reliability": 11,
+      "driver_workflow_earnings": 5,
+      "checkout_app_reliability": 4,
+      "issue_resolution": 3,
+      "price_fee_benefit": 2,
+      "membership_benefit": 1,
+      "review_trust_quality": 1
+    },
+    "UberEATS": {
+      "other": 18,
+      "delivery_reliability": 8,
+      "issue_resolution": 6,
+      "driver_workflow_earnings": 5,
+      "app_usability_ui": 4,
+      "price_fee_benefit": 3,
+      "checkout_app_reliability": 1
+    },
+    "grubhub": {
+      "other": 12,
+      "delivery_reliability": 11,
+      "issue_resolution": 9,
+      "checkout_app_reliability": 5,
+      "price_fee_benefit": 3,
+      "app_usability_ui": 2,
+      "driver_workflow_earnings": 2,
+      "membership_benefit": 1
+    },
+    "deliveroo": {
+      "driver_workflow_earnings": 1
+    },
+    "DoorDashDrivers": {
+      "other": 27,
+      "driver_workflow_earnings": 6,
+      "checkout_app_reliability": 4,
+      "delivery_reliability": 4,
+      "review_trust_quality": 2,
+      "issue_resolution": 1,
+      "price_fee_benefit": 1
+    },
+    "UberEatsDrivers": {
+      "other": 27,
+      "checkout_app_reliability": 5,
+      "review_trust_quality": 4,
+      "delivery_reliability": 3,
+      "app_usability_ui": 2,
+      "driver_workflow_earnings": 2,
+      "issue_resolution": 1,
+      "price_fee_benefit": 1
+    },
+    "postmates": {
+      "other": 14,
+      "checkout_app_reliability": 10,
+      "issue_resolution": 10,
+      "driver_workflow_earnings": 4,
+      "price_fee_benefit": 3,
+      "delivery_reliability": 3,
+      "review_trust_quality": 1
+    },
+    "couriersofreddit": {
+      "other": 15,
+      "driver_workflow_earnings": 9,
+      "checkout_app_reliability": 8,
+      "delivery_reliability": 6,
+      "issue_resolution": 3,
+      "general_positive_experience": 2,
+      "review_trust_quality": 1,
+      "app_usability_ui": 1
+    },
+    "search_post": {
+      "checkout_app_reliability": 107,
+      "price_fee_benefit": 72,
+      "other": 68,
+      "issue_resolution": 65,
+      "delivery_reliability": 13,
+      "driver_workflow_earnings": 13,
+      "review_trust_quality": 11,
+      "app_usability_ui": 6,
+      "menu_discovery": 4,
+      "membership_benefit": 1
+    }
+  }
+}
